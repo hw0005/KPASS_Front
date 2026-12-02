@@ -18,7 +18,7 @@ const Footer = () => {
                         <h4>서비스 바로가기</h4>
                         <span onClick={() => navigate('/kpass/main')}>메인 홈</span>
                         <span onClick={() => navigate('/kpass/search')}>대용량 공연 검색</span>
-                        <span onClick={() => navigate('/kpass/ai-recommend')}>AI 맞춤 일정 생성</span>
+                        <span onClick={() => navigate('/kpass/ai')}>AI 맞춤 공연 추천</span>
                     </div>
                     <div className="link-group">
                         <h4>내 서비스</h4>

@@ -28,17 +28,18 @@
 
 .header-nav {
     display: flex;
-    gap: 12px;
+    gap: 8px;
     align-items: center;
+    min-width: 0; /* ✅ flex 자식이 오른쪽 로그아웃 영역을 밀어내지 않도록 방지 */
 }
 
 .nav-item {
     background: none;
     border: none;
     color: #a1a1aa;
-    font-size: 0.92rem;
+    font-size: 0.9rem;
     font-weight: 700;
-    padding: 8px 12px;
+    padding: 8px 10px;
     border-radius: 8px;
     cursor: pointer;
     white-space: nowrap;
@@ -90,8 +91,8 @@
     color: #ffffff;
 }
 
-/* 📱 태블릿 & 스마트폰 반응형 (768px 이하) */
-@media (max-width: 768px) {
+/* 📱 반화면(데스크톱 분할) · 태블릿 · 스마트폰 반응형 (1024px 이하부터 2줄 전환) */
+@media (max-width: 1024px) {
     .kpass-header {
         padding: 10px 14px 6px 14px;
     }
@@ -115,7 +116,7 @@
         font-size: 0.8rem;
     }
 
-    /* 모바일에서는 메뉴바가 둘째 줄 전체를 차지하며 가로 스크롤 */
+    /* 1024px 이하에서는 메뉴바가 둘째 줄 전체를 차지하며 가로 스크롤 */
     .header-nav {
         order: 3;
         width: 100%;

@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { useNavigate } from 'react-router-dom';
 import axiosClient from '../../api/axiosClient';
 import Header from '../../components/common/Header';
+import Footer from '../../components/common/Footer';
 
 const CATEGORIES = [
     { label: '전체', value: 'ALL' },
@@ -463,6 +464,7 @@ export default function MapPage() {
                     )}
                 </div>
             </main>
+            <Footer />
         </div>
     );
 }

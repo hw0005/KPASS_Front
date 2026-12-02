@@ -18,6 +18,10 @@ import CartPage from '../pages/cart/CartPage';
 import MyReservationsPage from '../pages/user/MyReservationsPage';
 //-------------------------메인
 
+
+//-- AI
+import AiRecommendPage from '../pages/ai/AiRecommendPage';
+
 //-- 지도
 import MapPage from '../components/map/MapPage';
 
@@ -47,6 +51,11 @@ const AppRouter = () => {
                 <Route path="/kpass/checkout" element={<CheckoutPage />} />
                 <Route path="/kpass/cart" element={<CartPage />} />
                 <Route path="/kpass/reservations" element={<MyReservationsPage />} />
+
+
+                {/* AI */}
+                <Route path="/kpass/ai" element={<AiRecommendPage />} />
+
 
                 {/* 지도 */}
                 <Route path="/kpass/map" element={<MapPage />} />
